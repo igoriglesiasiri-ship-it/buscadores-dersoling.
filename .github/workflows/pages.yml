@@ -18,7 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 actualizar.py
-      - run: mkdir public && cp index.html redisol-local.html pages.json public/
+      - run: mkdir public && cp index.html redisol-local.html asistente-ia.html pages.json public/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
